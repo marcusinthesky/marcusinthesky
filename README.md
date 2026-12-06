@@ -1,8 +1,6 @@
 # Marcus Gawronsky
 
-Applied AI · decision science · quantitative research · reliable software
-
-I translate mathematical and computational research into production systems, reproducible evidence, and tools people can trust.
+As a lead and founder, Marcus has built teams of machine learning engineers and research scientists with leading publications with Deep Mind, Google and Oxford University in journals such as Nature, ICASSP, IJCNLP and EMNL. His AI infrastructure  has scaled to tens of million of daily requests, delivering over 27% uplift in revenue across randomized control trials. Marcus serves on the FinFm programme committee on Foundation Model and Generative AI in Finance for AAAI - the leading global conference on Artificial Intellegence - with proceeding in the World Finance Conference and World Banking and Finance Symposium, and publications in the CFA Institute's global newsletter. Marcus holds a Master of Science in Advanced Analytics & Decision Sciences (m. nom. Statistics with Data Science) from the University of Cape Town, a Bachelor of Business Science in Finance (m. nom. Finance, Investments & Banking, with a minor in Economics), and is a member of both the Institute For Operations Research And The Management Sciences and the Society for Financial Econometrics (SoFiE). Marcus is the maintainer of CCFinance, the largest open dataset of english, language financial news, as as well various open-source projects on formal verification and agentic systems. Marcus is Claude for Enterprise Certified, and has lecturered internationally on Risk Management and Financial Engineering.  His experience spans the infrastructure powering AI, and research needed to define what is possible. 
 
 [Portfolio](https://marcusinthesky.github.io/) · [Research](https://marcusinthesky.github.io/research/) · [Publications](https://marcusinthesky.github.io/publications/) · [CV](https://marcusinthesky.github.io/cv/) · [Blog](https://marcusinthesky.github.io/blog/)
 
@@ -13,18 +11,6 @@ I translate mathematical and computational research into production systems, rep
 - [Pricing Perspective](https://marcusinthesky.github.io/PricingPerspective/) — probability-valued firm information, asset co-movement, spatial interaction fields, and certified diversification bounds.
 - [Precarious Papers](https://github.com/marcusinthesky/precarious-papers) — financial econometrics, public financial-data breaches, offshore entities, and market pricing.
 - [Talks](https://github.com/marcusinthesky/Talks) — technical presentations for industry and research audiences.
-
-## Current research
-
-My work spans information geometry, representation learning, spatial econometrics, causal inference, quantitative finance, and reproducible research software. Canonical manuscript links and status live on the [publications page](https://marcusinthesky.github.io/publications/).
-
-## Latest writing
-
-<!-- WRITING:START -->
-- [Reproducibility is a Graph](https://marcusinthesky.github.io/PricingPerspective/blog/reproducibility-is-a-graph/) — Pricing Perspective
-- [The Tidal Wave of AI Research in Finance](https://marcusinthesky.github.io/PricingPerspective/blog/tidal-wave-of-ai-research-in-finance/) — Pricing Perspective
-- [Vintage Reproducible ET Tax Models](https://marcusinthesky.github.io/PricingPerspective/blog/vintage-reproducible-ettax-models/) — Pricing Perspective
-<!-- WRITING:END -->
 
 ## GitHub activity
 
